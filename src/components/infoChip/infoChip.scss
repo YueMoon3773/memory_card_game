@@ -1,0 +1,26 @@
+.infoChip {
+    @include flexCenter;
+    font-size: $fs_heading_sm;
+    font-weight: 500;
+    color: $snow_white_color;
+    padding: 0.16em 0.6em;
+
+    background-color: $dark_yellow_color;
+    transition: all 360ms ease-in-out;
+    border-radius: 16px;
+
+    &:hover {
+        background-color: $yellow_color;
+        color: $black_text;
+        & > .infoChipText {
+            color: $black_text;
+        }
+    }
+
+    & > .infoChipText {
+        margin-left: 0.3em;
+        font-size: calc($fs_heading_sm * 120 / 100);
+        font-weight: 660;
+        transition: all 360ms ease-in-out;
+    }
+}

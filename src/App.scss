@@ -1,0 +1,45 @@
+.app {
+    width: 100%;
+    min-height: 100vh;
+    @include flexColumn;
+    align-items: center;
+    justify-content: stretch;
+}
+
+.header {
+    width: 100%;
+    @include flexColumn;
+    align-items: center;
+    gap: $distance_lg;
+    background-color: $primary_darkest_color;
+    padding: 2.6em 5.6em;
+    cursor: default;
+}
+
+.heading {
+    font-size: calc($fs_heading_xl * 120 / 100);
+    font-size: $fs_heading_xl;
+    color: $white_text;
+}
+
+.headingGuidance {
+    font-size: $fs_normal_lg;
+    color: $snow_white_color;
+}
+
+.headerInfo {
+    @include flexCenter;
+    gap: $distance_xxxl;
+}
+
+.main {
+    width: 100%;
+    flex: 1;
+    background-color: $primary_lighter_color;
+
+    @include displayGrid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-auto-rows: 260px;
+    gap: clamp(20px, 2.6em, 30px);
+    padding: 3.6em 5.6em;
+}
